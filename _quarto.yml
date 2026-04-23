@@ -17,6 +17,6 @@ execute:
   error: false
 
 redivis:
-  user: datapages
-  dataset: palmerpenguins
-  table: penguins
+  user: TobiCn
+  dataset: a-head-taller-meta-analysis
+  table: meta-analysis-data
